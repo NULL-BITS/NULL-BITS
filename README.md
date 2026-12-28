@@ -38,7 +38,7 @@
 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2458](https://github.com/zortos293/Lichii/issues/2458#issuecomment-7083809690) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
+1. 🗣 Commented on [#2562](https://github.com/zortos293/Lichii/pull/2562#issuecomment-8131672411) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
 2. ℹ️ Labeled issue [#2458](https://github.com/zortos293/Lichii/issues/2458) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
 3. ❗ Opened issue [#2458](https://github.com/zortos293/Lichii/issues/2458) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
 4. ❗ Opened issue [#4716](https://github.com/ValveSoftware/csgo-osx-linux/issues/4716) in [ValveSoftware/csgo-osx-linux](https://github.com/ValveSoftware/csgo-osx-linux)
