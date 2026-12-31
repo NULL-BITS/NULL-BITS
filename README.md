@@ -38,10 +38,10 @@
 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2562](https://github.com/zortos293/Lichii/pull/2562#issuecomment-8131672411) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
-2. ℹ️ Labeled issue [#2458](https://github.com/zortos293/Lichii/issues/2458) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
-3. ❗ Opened issue [#2458](https://github.com/zortos293/Lichii/issues/2458) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
-4. ❗ Opened issue [#4716](https://github.com/ValveSoftware/csgo-osx-linux/issues/4716) in [ValveSoftware/csgo-osx-linux](https://github.com/ValveSoftware/csgo-osx-linux)
+1. ℹ️ Labeled issue [#91](https://github.com/nitinbngowda/OpenN3Display/issues/91) in [nitinbngowda/OpenN3Display](https://github.com/nitinbngowda/OpenN3Display)
+2. ❗ Opened issue [#91](https://github.com/nitinbngowda/OpenN3Display/issues/91) in [nitinbngowda/OpenN3Display](https://github.com/nitinbngowda/OpenN3Display)
+3. 🗣 Commented on [#2458](https://github.com/zortos293/Lichii/issues/2458#issuecomment-8252548848) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
+4. 🗣 Commented on [#2562](https://github.com/zortos293/Lichii/pull/2562#issuecomment-8131672411) in [zortos293/Lichii](https://github.com/zortos293/Lichii)
 5. 🔓 Reopened issue [#5181](https://github.com/hyprwm/Hyprland/issues/5181) in [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland)
 <!--END_SECTION:activity-->
 <br>
